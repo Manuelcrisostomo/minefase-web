@@ -1,4 +1,4 @@
-//no borres nada solo actuliza y dame el codigo completo y comnta el codigo para saber que hace cadacosa y aque parte de la pagina corresponde en palabras simples  // ================================================
+//edintifica el boton de la opcion para elegir admintrador o usuario normal y quitalo y en sulugar pon que  solo diga el rol asignado // ================================================
 // IMPORTACIONES Y CONFIGURACIÓN
 // ================================================
 import {
@@ -70,10 +70,11 @@ export function showUserDashboard() {
         <label>Teléfono:</label><input type="text" id="telefono" placeholder="Teléfono" />
         <label>Dirección:</label><input type="text" id="direccion" placeholder="Dirección" />
         <label>ID del Dispositivo:</label><input type="text" id="deviceId" placeholder="Ej: device_38A839E81F84" />
-      
-        <!-- Rol mostrado en lugar de select -->
         <label>Rol:</label>
-        <p id="rolAsignado">Cargando...</p>
+        <select id="isAdmin">
+          <option value="false">Usuario Normal</option>
+          <option value="true">Administrador</option>
+        </select>
 
         <h3>Tipo de Mina</h3>
         <select id="tipoMina">
